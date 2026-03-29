@@ -1,0 +1,24 @@
+{
+  "common": {
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "packages": "Paquetes",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar sesión",
+    "getStarted": "Empezar",
+    "choosePlan": "Elija su plan de ganancias",
+    "welcomeBack": "Bienvenido de nuevo",
+    "createAccount": "Crear cuenta",
+    "language": "Idioma"
+  },
+  "home": {
+    "title": "GANA CADA DÍA",
+    "subtitle": "La primera plataforma de ganancias animada en 3D del mundo con pagos criptográficos fluidos.",
+    "features": {
+      "secure": "Pagos Seguros",
+      "fast": "Retiros Rápidos",
+      "support": "Soporte 24/7"
+    }
+  }
+}

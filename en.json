@@ -1,0 +1,24 @@
+{
+  "common": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "packages": "Packages",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "getStarted": "Get Started",
+    "choosePlan": "Choose Your Earning Plan",
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create Account",
+    "language": "Language"
+  },
+  "home": {
+    "title": "EARN EVERYDAY",
+    "subtitle": "The world's first 3D-animated earning platform with seamless crypto payments.",
+    "features": {
+      "secure": "Secure Payments",
+      "fast": "Fast Withdrawals",
+      "support": "24/7 Support"
+    }
+  }
+}
